@@ -1,1 +1,2 @@
 feat(core): add retry policy
+fix(core): retry on HTTP 503

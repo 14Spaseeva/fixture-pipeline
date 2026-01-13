@@ -1,1 +1,2 @@
 feat(core): add --dry-run flag
+feat(cli)!: rename --out to --output
